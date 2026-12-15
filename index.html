@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Home Photo Prep Checklist | Real Estate Marketing Pro</title>
+  <meta name="description" content="A free checklist that helps homeowners get ready for listing photos. Add your details and download your copy.">
+  <meta name="theme-color" content="#192744">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:title" content="Home Photo Prep Checklist | Real Estate Marketing Pro">
+  <meta property="og:description" content="A free checklist to send homeowners before photo day.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    /* Values measured from www.realestatemarketing.pro at 1440px wide */
+    :root { --header-h: 101px; --pad: 4vw; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: #fff; overflow-x: hidden; }
+    body { font-family: "Poppins", sans-serif; font-weight: 300; font-size: 16px; color: #000; }
+
+    /* shared css */
+    /* Header and footer measured from www.realestatemarketing.pro on December 14, 2026.
+       Edit work/remp-site/site-shell/, then run apply.py. Do not edit this block in a page. */
+    body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    .site-header { position: relative; z-index: 20; min-height: 64px; display: flex; align-items: center;
+      justify-content: space-between; gap: 13px; padding: 1.3vw 4vw; background: #fff; }
+    .logo { flex: 0 0 auto; }
+    .logo img { display: block; height: 32px; width: auto; }
+    .nav { flex: 1 1 auto; display: flex; flex-wrap: wrap; justify-content: flex-end; column-gap: 1.1vw; }
+    .nav a { color: #000; text-decoration: none; font-size: 16px; line-height: 32px; white-space: nowrap;
+      background: linear-gradient(#000,#000) no-repeat left calc(100% - 2px) / 0 1px; transition: background-size .2s; }
+    .nav a:hover, .nav a.active { background-size: 100% 1px; }
+    .menu-btn { display: none; position: relative; flex: 0 0 47px; height: 37px; background: none; border: 0; padding: 0; cursor: pointer; }
+    .menu-btn span { position: absolute; left: 6px; top: 12.5px; width: 35px; height: 1px; background: #000; transition: transform .25s, top .25s, left .25s, width .25s; }
+    .menu-btn span + span { top: 23.5px; }
+    @media (max-width: 799px) {
+      .site-header { display: block; height: calc(12vw + 37px); min-height: 0; padding: 0; }
+      .menu-btn { display: block; position: absolute; z-index: 2; left: 6vw; top: 6vw; width: 47px; }
+      .logo { position: absolute; z-index: 2; left: 0; right: 0; top: 0; bottom: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+      .logo img { height: 32px; pointer-events: auto; }
+      .nav { position: fixed; inset: 0; padding: calc(12vw + 37px) 6vw 0; background: #fff; flex-flow: column nowrap; align-items: center; justify-content: safe center;
+        overflow-y: auto; opacity: 0; visibility: hidden; transition: opacity .4s cubic-bezier(.4,0,.2,1), visibility .4s; }
+      .nav a { flex: 0 0 auto; color: #25274d; font-size: min(8.5vw, 6vh); line-height: 1; padding: .353em 0; background: none; }
+      .menu-open { overflow: hidden; }
+      .menu-open .site-header { position: fixed; left: 0; right: 0; top: 0; }
+      .menu-open body { padding-top: calc(12vw + 37px); }
+      .menu-open .nav { opacity: 1; visibility: visible; }
+      .menu-open .menu-btn span { left: 9px; top: 18px; width: 29px; transform: rotate(45deg); }
+      .menu-open .menu-btn span + span { transform: rotate(-45deg); }
+    }
+    @media (max-width: 767px) { .logo img { height: auto; width: calc(88vw - 100px); } }
+
+    .site-footer { position: relative; background: #000; color: #fff; height: calc(17.9vw + 89.7px); line-height: 28.8px; }
+    /* Black space above the footer, as on the site's own Listing Writer Pro page */
+    @media (min-width: 768px) { .site-footer { box-sizing: content-box; border-top: 48px solid #000; } }
+    .site-footer a { color: #fff; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3.2px; }
+    .site-footer p, .site-footer ul { margin: 0; padding: 0; list-style: none; }
+    .site-footer > * { position: absolute; }
+    /* The site uses Proxima Nova here, which only Squarespace may serve. Figtree, spaced to the same width, stands in. */
+    .site-footer .f-title { left: 4vw; top: 0; font: 400 calc(16px + .72vw)/1.171 Figtree, Poppins, sans-serif; letter-spacing: -.0094em; white-space: nowrap; }
+    .f-mail { left: 4vw; top: calc(3.97vw + 20.8px); }
+    .f-phone { left: 4vw; top: calc(3.97vw + 65.6px); }
+    .f-social { left: calc(9.75vw - 40.8px); top: calc(9.92vw + 54.4px); display: flex; gap: 16px; }
+    .f-social a { display: block; } .f-social svg { width: 28px; height: 28px; fill: #fff; display: block; }
+    .f-links { top: -.9px; } .f-links li + li { margin-top: 16px; }
+    .f-links.one { left: calc(69.17vw + 7.8px); } .f-links.two { left: calc(84.5vw + 9.7px); right: 4vw; }
+    .f-badges { left: 50%; top: calc(5.77vw + 63.9px); width: calc(23vw - 8.2px); transform: translateX(-50%); }
+    .f-badges img { width: 100%; height: auto; display: block; }
+    @media (max-width: 1199px) {
+      .site-footer { height: calc(8.13vw + 207px); } .f-mail { top: 68.8px; } .f-phone { top: 113.6px; } .f-social { top: 174.2px; } .f-badges { top: calc(159px - 2.16vw); }
+    }
+    @media (max-width: 960px) {
+      .site-footer { height: calc(7.95vw + 266.4px); } .f-mail { top: calc(1.82vw + 75.4px); } .f-phone { top: calc(1.82vw + 120.2px); } .f-social { top: 231.8px; } .f-badges { top: calc(199.7px - 1.59vw); }
+    }
+    @media (max-width: 767px) {
+      .site-footer { height: 866px; }
+      .site-footer .f-title, .f-mail, .f-phone, .f-links.one, .f-links.two { left: 6vw; right: 6vw; }
+      .site-footer .f-title { top: 34px; font-size: 22.48px; } .f-mail { top: 104.1px; } .f-phone { top: 148.9px; }
+      .f-social { left: calc(50% - 36px); top: 210px; } .f-badges { top: 280px; width: min(246.3px, 65.3vw); }
+      .f-links.one { top: 524.1px; } .f-links.two { top: 699.9px; }
+    }
+    @media (max-width: 640px) { .site-footer .f-title, .f-mail, .f-phone, .f-links { text-align: center; } }
+    @media (max-width: 575px) { .site-footer .f-title { font-size: 21.86px; } }
+    .site-header a:focus-visible, .menu-btn:focus-visible { outline: 2px solid #28648a; outline-offset: 3px; }
+    .site-footer a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { .nav, .nav a, .menu-btn span { transition: none !important; } }
+/* end shared css */
+
+    /* Form page */
+    :root { --band: 124px; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 64px 24px 80px; display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: clamp(36px, 6vw, 72px); align-items: start; }
+    .preview img { width: 100%; height: auto; display: block; border: 1px solid #c5ccdf; }
+    .preview p { margin: 12px 0 0; font-size: 14px; text-align: center; }
+    .wrap h2 { margin: 0 0 12px; font-weight: 600; font-size: 26px; line-height: 1.25; color: #182643; }
+    .wrap .intro { margin: 0 0 28px; line-height: 1.7; }
+    .wrap label { display: block; font-weight: 600; font-size: 14px; color: #182643; margin: 0 0 6px; }
+    .wrap input { width: 100%; height: 48px; margin: 0 0 20px; padding: 0 14px; font: 400 16px Poppins, sans-serif; color: #182643;
+      background: #fff; border: 1px solid #7c86a3; border-radius: 6px; -webkit-appearance: none; appearance: none; }
+    .wrap input:focus { outline: 3px solid #8a9abe; outline-offset: 1px; border-color: #182643; }
+    .row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 18px; }
+    .go { width: 100%; min-height: 54px; border: 0; border-radius: 6px; background: #182643; color: #fff; cursor: pointer;
+      font: 600 16px Poppins, sans-serif; letter-spacing: .02em; text-transform: uppercase; }
+    .go:hover { background: #28385c; } .go:focus-visible { outline: 3px solid #8a9abe; outline-offset: 2px; } .go:disabled { opacity: .6; cursor: default; }
+    .msg { min-height: 24px; margin: 14px 0 0; font-weight: 400; } .msg.bad { color: #a01c1c; }
+    .small { margin: 10px 0 0; font-size: 14px; line-height: 1.7; } .small a { color: #28648a; font-weight: 400; }
+
+    /* Title band, like the black top section on the site's pages */
+    .title-band { background: #000; color: #fff; text-align: center; min-height: var(--band);
+      display: flex; flex-direction: column; justify-content: center; padding: 16px 24px; }
+    .title-band h1 { margin: 0; font-weight: 600; font-size: 34px; letter-spacing: .01em; line-height: 1.2; }
+    .title-band p { margin: 8px 0 0; color: #aaa; font-size: 17px; font-weight: 300; }
+
+    @media (max-width: 960px) { .wrap { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+    @media (max-width: 359px) { .row { grid-template-columns: minmax(0, 1fr); } }
+    @media (max-width: 767px) {
+      :root { --header-h: 64px; --band: 92px; }
+      .wrap { grid-template-columns: minmax(0, 1fr); gap: 44px; padding: 36px 20px 56px; }
+      .preview { order: 2; } .wrap h2 { font-size: 23px; }
+      .title-band h1 { font-size: 20px; }
+      .title-band p { font-size: 14px; margin-top: 4px; }
+
+    }
+  </style>
+</head>
+<body>
+  <!-- shared header -->
+  <header class="site-header">
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <a class="logo" href="https://www.realestatemarketing.pro/" aria-label="Real Estate Marketing Pro home">
+      <img src="remp-logo.png" alt="Real Estate Marketing Pro">
+    </a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="https://www.realestatemarketing.pro/">HOME</a>
+      <a href="https://www.realestatemarketing.pro/services">SERVICES</a>
+      <a href="https://www.realestatemarketing.pro/pricing">PRICING</a>
+      <a href="https://www.realestatemarketing.pro/marketing-kit">MARKETING KIT</a>
+      <a href="https://www.realestatemarketing.pro/client-portal">CLIENT PORTAL</a>
+      <a href="https://www.realestatemarketing.pro/testimonials">TESTIMONIALS</a>
+      <a href="https://www.realestatemarketing.pro/about">ABOUT</a>
+      <a href="https://www.realestatemarketing.pro/listing-writer-pro">LISTING WRITER PRO</a>
+      <a href="https://www.realestatemarketing.pro/contact">CONTACT</a>
+    </nav>
+  </header>
+<!-- end shared header -->
+
+  <section class="title-band">
+    <h1>HOME PHOTO PREP CHECKLIST</h1>
+    <p>A free checklist to send homeowners before photo day</p>
+  </section>
+
+  <main class="wrap">
+    <div class="preview">
+      <img src="checklist-preview.jpg" width="935" height="1210" alt="First page of the Get Your Home Ready for Photos checklist">
+      <p>Two pages, ready to email or print</p>
+    </div>
+    <form id="f" novalidate>
+      <h2>Add your details and download your copy</h2>
+      <p class="intro">Your details will be printed on page 2. Only your name is required. Then send the checklist to your homeowner.</p>
+      <label for="agent">Your name</label>
+      <input id="agent" name="agent" autocomplete="name" maxlength="80">
+      <label for="contact">Your phone or email</label>
+      <input id="contact" name="contact" maxlength="90">
+      <label for="address">Property address</label>
+      <input id="address" name="address" autocomplete="off" maxlength="110">
+      <div class="row">
+        <div><label for="date">Photo date</label><input id="date" name="date" type="date"></div>
+        <div><label for="time">Photo time</label><input id="time" name="time" type="time" step="300"></div>
+      </div>
+      <button class="go" type="submit">Download my checklist</button>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+      <p class="small">What you type stays in your browser. I don't receive it or save it.<br>
+      Prefer to fill it in by hand? <a href="home-photo-prep-checklist.pdf" download>Download a blank copy</a>.</p>
+    </form>
+  </main>
+
+  <!-- shared footer -->
+  <footer class="site-footer">
+    <p class="f-title">Real Estate Marketing Pro</p>
+    <p class="f-mail"><a href="mailto:hello@realestatemarketing.pro">hello@realestatemarketing.pro</a></p>
+    <p class="f-phone"><a href="sms:9177059181">(917) 705-9181</a></p>
+    <div class="f-social">
+      <a href="http://instagram.com/real_estate_marketing.pro" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="2.2" y="2.2" width="23.6" height="23.6" rx="6.4" fill="none" stroke="#fff" stroke-width="2.4"/><circle cx="14" cy="14" r="5.5" fill="none" stroke="#fff" stroke-width="2.4"/><circle cx="20.9" cy="7.1" r="1.6"/></svg></a>
+      <a href="https://www.facebook.com/profile.php?id=61552153254970&amp;mibextid=LQQJ4d" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M16 27V15.4h4l.7-4.9H16V7.7c0-1.4.6-2.4 2.5-2.4H21V1.2c-.5-.1-2-.2-3.500-.2-3.700 0-6.200 2.200-6.200 6.100v3.400H7.200v4.900h4.100V27z"/></svg></a>
+    </div>
+    <div class="f-badges"><img src="badges.png" alt="Zillow Certified ShowingTime+ and F.C. Tucker Approved Vendor badges"></div>
+    <ul class="f-links one">
+      <li><a href="https://www.realestatemarketing.pro/about">About</a></li>
+      <li><a href="https://www.realestatemarketing.pro/services">Services</a></li>
+      <li><a href="https://www.realestatemarketing.pro/pricing">Pricing</a></li>
+      <li><a href="https://www.realestatemarketing.pro/testimonials">Testimonials</a></li>
+    </ul>
+    <ul class="f-links two">
+      <li><a href="https://www.realestatemarketing.pro/terms">Terms</a></li>
+      <li><a href="https://www.realestatemarketing.pro/marketing-kit">Marketing Kit</a></li>
+      <li><a href="https://www.realestatemarketing.pro/client-portal">Client Portal</a></li>
+      <li><a href="https://www.realestatemarketing.pro/contact">Contact</a></li>
+    </ul>
+  </footer>
+<!-- end shared footer -->
+
+  <script>
+    // shared js
+    const hdr = document.querySelector('.site-header'), root = document.documentElement;
+    const setH = () => root.style.setProperty('--header-h', hdr.offsetHeight + 'px');
+    setH(); addEventListener('resize', setH); document.fonts && document.fonts.ready.then(setH);
+    const btn = document.querySelector('.menu-btn');
+    const menu = (open) => { root.classList.toggle('menu-open', open); btn.setAttribute('aria-expanded', open); btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); if (open) btn.focus(); };
+    btn.addEventListener('click', () => menu(!root.classList.contains('menu-open')));
+    addEventListener('keydown', (e) => { if (e.key === 'Escape' && root.classList.contains('menu-open')) { menu(false); btn.focus(); } });
+    matchMedia('(min-width: 800px)').addEventListener('change', () => menu(false));
+// end shared js
+  </script>
+  <script src="pdf-lib.min.js"></script>
+  <script>
+    // Fills the four blanks on page 2 in the visitor's own browser. Nothing is sent anywhere.
+    const form = document.getElementById('f'), msg = document.getElementById('msg'), go = form.querySelector('.go');
+    const say = (text, bad) => { msg.textContent = text; msg.classList.toggle('bad', !!bad); };
+    const when = (d, t) => {
+      const out = [];
+      if (d) { const [y, m, day] = d.split('-').map(Number);
+        out.push(new Date(y, m - 1, day).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' })); }
+      if (t) { const [h, min] = t.split(':').map(Number);
+        out.push((h % 12 || 12) + ':' + String(min).padStart(2, '0') + (h < 12 ? ' AM' : ' PM')); }
+      return out.join(', ');
+    };
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const v = (id) => form.elements[id].value.trim().replace(/\s+/g, ' ');
+      if (!v('agent')) { say('Please add your name first.', true); form.elements.agent.focus(); return; }
+      go.disabled = true; say('Making your checklist...');
+      try {
+        const res = await fetch('home-photo-prep-checklist.pdf'); if (!res.ok) throw new Error('checklist ' + res.status);
+        const doc = await PDFLib.PDFDocument.load(await res.arrayBuffer());
+        const font = await doc.embedFont(PDFLib.StandardFonts.Helvetica), pdf = doc.getForm(), page = doc.getPage(1);
+        const fill = { 'Agent name': v('agent'), 'Agent phone or email': v('contact'), 'Property address': v('address'), 'Photo date and time': when(v('date'), v('time')) };
+        for (const [name, text] of Object.entries(fill)) {
+          const box = pdf.getTextField(name).acroField.getWidgets()[0].getRectangle();
+          let size = 10; while (size > 5 && font.widthOfTextAtSize(text, size) > box.width - 8) size -= 0.25;
+          page.drawText(text, { x: box.x + 4, y: box.y + box.height / 2 - size * 0.35, size, font, color: PDFLib.rgb(.094, .149, .263) });
+        }
+        // The details are printed on the page now, so remove the empty typing boxes
+        page.node.delete(PDFLib.PDFName.of('Annots')); doc.catalog.delete(PDFLib.PDFName.of('AcroForm'));
+        const url = URL.createObjectURL(new Blob([await doc.save()], { type: 'application/pdf' }));
+        const slug = v('address').split(',')[0].toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+        const a = document.createElement('a'); a.href = url; a.download = 'home-photo-prep-checklist' + (slug ? '-' + slug : '') + '.pdf';
+        document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 60000);
+        say('Done. Look in your downloads for the checklist.');
+      } catch (err) {
+        console.error(err);
+        if (/WinAnsi/.test(err.message)) say('Please use plain letters and numbers, without emoji or special symbols.', true);
+        else say("That didn't work. Please use the blank copy below, or email hello@realestatemarketing.pro.", true);
+      }
+      go.disabled = false;
+    });
+  </script>
+</body>
+</html>
