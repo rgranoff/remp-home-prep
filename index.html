@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Home Photo Prep Checklist | Real Estate Marketing Pro</title>
-  <meta name="description" content="A free checklist that helps homeowners get ready for listing photos. Add your details and download your copy.">
+  <meta name="description" content="A free checklist that helps sellers get ready for listing photos. Add your details and download your copy.">
   <meta name="theme-color" content="#192744">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta property="og:title" content="Home Photo Prep Checklist | Real Estate Marketing Pro">
-  <meta property="og:description" content="A free checklist to send homeowners before photo day.">
+  <meta property="og:description" content="A free checklist to send sellers before photo day.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
@@ -147,7 +147,7 @@
 
   <section class="title-band">
     <h1>HOME PHOTO PREP CHECKLIST</h1>
-    <p>A free checklist to send homeowners before photo day</p>
+    <p>A free checklist to send sellers before photo day</p>
   </section>
 
   <main class="wrap">
@@ -157,7 +157,7 @@
     </div>
     <form id="f" novalidate>
       <h2>Add your details and download your copy</h2>
-      <p class="intro">Your details will be printed on page 2. Only your name is required. Then send the checklist to your homeowner.</p>
+      <p class="intro">Your details will be printed on page 2. Then send the checklist to your seller.</p>
       <label for="agent">Your name</label>
       <input id="agent" name="agent" autocomplete="name" maxlength="80">
       <label for="contact">Your phone or email</label>
@@ -228,7 +228,6 @@
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       const v = (id) => form.elements[id].value.trim().replace(/\s+/g, ' ');
-      if (!v('agent')) { say('Please add your name first.', true); form.elements.agent.focus(); return; }
       go.disabled = true; say('Making your checklist...');
       try {
         const res = await fetch('home-photo-prep-checklist.pdf'); if (!res.ok) throw new Error('checklist ' + res.status);
